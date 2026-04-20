@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#1a1a2e"/>
+  <text
+    x="200"
+    y="130"
+    font-family="Arial, sans-serif"
+    font-size="96"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#f0e68c"
+    direction="rtl"
+  >שלום</text>
+</svg>
